@@ -1,0 +1,7 @@
+# Work log
+### 9.3.2017 (3h)
+- Project started
+- Landing page configured
+- Database table for basic stock information made
+### 11.5.2017 (2h)
+- Travis and Heroku deploy pipe configured
