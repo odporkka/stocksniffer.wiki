@@ -1,1 +1,3 @@
-Welcome to the stocksniffer wiki!
+# Stocksniffer by Ode
+
+Project for sniffing promising stocks from market.. sniff sniff!
