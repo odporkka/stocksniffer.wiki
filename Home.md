@@ -2,7 +2,7 @@
 
 Project for sniffing promising stocks from market.. sniff sniff!
 
-[Worklog](https://github.com/odporkka/stocksniffer/wiki/Worklog)
+[- worklog](https://github.com/odporkka/stocksniffer/wiki/Worklog)
 
 
 
