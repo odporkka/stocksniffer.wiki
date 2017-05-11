@@ -1,3 +1,4 @@
+### Hours spent: 5
 ### 9.3.2017 (3h)
 - Project started
 - Landing page configured
