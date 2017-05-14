@@ -5,3 +5,5 @@
 - Database table for basic stock information made
 ### 11.5.2017 (2h)
 - Travis and Heroku deploy pipe configured
+### 14.5.2017 (5h)
+- Alpha Vantage stock API added
