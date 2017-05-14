@@ -7,3 +7,4 @@
 - Travis and Heroku deploy pipe configured
 ### 14.5.2017 (5h)
 - Alpha Vantage stock API added
+- Bootstrap added
