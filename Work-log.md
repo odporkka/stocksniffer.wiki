@@ -1,4 +1,4 @@
-### Total time spent on project: 5h
+### Total time spent on project: 10h
 ### 9.3.2017 (3h)
 - Project started
 - Landing page configured
