@@ -9,3 +9,5 @@
 - Alpha Vantage stock API added
 - Bootstrap added
 - Stock view now has 3 month movement calculated
+### 16.5.2017 (4h)
+- CSV import for symbols added
