@@ -9,9 +9,13 @@
 - Alpha Vantage stock API added
 - Bootstrap added
 - Stock view now has 3 month movement calculated
-### 16.5.2017 (4h)
+### 15.5.2017 (4h)
 - CSV import for symbols added (NASDAQ and NYSE)
-### 17.5.2017 (5h)
+### 16.5.2017 (5h)
 - XETRA instrument list import added
-### 18.5.2017 (6h)
+### 17.5.2017 (6h)
 - Since Google decided to not support finance API anymore I made my own scraper. Yay! Data!
+### 18.5.2017 (7h)
+- Refactored Stocks to NasdaqInstruments
+- Refactored folder structure for tests
+- Upgraded to Rails 5.0.3 to avoid deprecation warnings
