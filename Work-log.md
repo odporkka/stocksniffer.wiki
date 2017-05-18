@@ -14,8 +14,10 @@
 ### 16.5.2017 (5h)
 - XETRA instrument list import added
 ### 17.5.2017 (6h)
-- Since Google decided to not support finance API anymore I made my own scraper. Yay! Data!
---- 25h mark! ---
+- Since Google decided to not support finance API anymore I made my own scraper. Yay! Data! 
+ 
+###--- 25h mark! ---  
+
 ### 18.5.2017 (7h)
 - Refactored Stocks to NasdaqInstruments
 - Refactored folder structure for tests
