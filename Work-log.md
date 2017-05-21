@@ -1,4 +1,4 @@
-### Total time spent on project: 32h
+### Total time spent on project: 52h
 ### 9.3.2017 (3h)
 - Project started
 - Landing page configured
@@ -14,11 +14,12 @@
 ### 16.5.2017 (5h)
 - XETRA instrument list import added
 ### 17.5.2017 (6h)
-- Since Google decided to not support finance API anymore I made my own scraper. Yay!  
- 
-### --- 25h mark! ---  
-
+- Since Google decided to not support finance API anymore I made my own scraper. Yay!   
 ### 18.5.2017 (7h)
 - Refactored Stocks to NasdaqInstruments
 - Refactored folder structure for tests
 - Upgraded to Rails 5.0.3 to avoid deprecation warnings
+### 19. -21.5.2017 (~20h)
+- Lots of test writing and test env configuring with rspec & capybara
+- Test coverage now 100%  
+### --- 50h mark! (52) --- 
