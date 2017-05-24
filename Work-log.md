@@ -22,4 +22,6 @@
 ### 19. -21.5.2017 (~20h)
 - Lots of test writing and test env configuring with rspec & capybara
 - Test coverage now 100%  
-### --- 50h mark! (52) --- 
+### --- 50h mark! (52) ---  
+### 24.5.2017 (2h)
+- Coveralls line coverage report added
