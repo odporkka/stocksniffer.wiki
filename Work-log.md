@@ -1,4 +1,4 @@
-### Total time spent on project: 54h
+### Total time spent on project: 62h
 ### 9.3.2017 (3h)
 - Project started
 - Landing page configured
@@ -25,3 +25,8 @@
 ### --- 50h mark! (52) ---  
 ### 24.5.2017 (2h)
 - Coveralls line coverage report added
+### 25.5.2017 (8h)
+- Made first Data Model with yuml.me
+- Added symbol field for XetraInstrument
+- Updated csv parsing for XetraInstrument. Now imports only real tradable stocks on market + symbol
+- Updated tests
