@@ -30,3 +30,5 @@
 - Added symbol field for XetraInstrument
 - Updated csv parsing for XetraInstrument. Now imports only real tradable stocks on market + symbol
 - Updated tests
+### 23.12.2017 (2h)
+- Added Yahoo finance scraper
