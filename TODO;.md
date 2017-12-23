@@ -8,4 +8,5 @@
 - Evaluate and rank stocks based on gathered data  
 (https://www.investopedia.com/university/fiveminute/)  
 - Make stock suggestions page based on rank  
-- Make scraper for investing sites and gather news and analyst data. Give scores for stocks based on this.  
+- Make scraper for investing sites and gather news and analyst data  
+Give scores for stocks based on this.  
