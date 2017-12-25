@@ -39,3 +39,5 @@
 - Map Yahoo scraper results to finance object
 ### 25.12 (2h)
 - Some more Yahoo to object mapping and tests
+- Added delayed_job gem for background jobs
+- Csv read is now ran on background
