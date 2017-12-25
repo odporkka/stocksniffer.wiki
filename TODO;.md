@@ -1,5 +1,4 @@
-### Things to do and consider  
-- Map scraped data to finance object  
+### Things to do and consider   
 - Make historical data object for finance objects  
 - Background fetch finance data with scrapers  
 - Background fetch historical data for all stocks  
