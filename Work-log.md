@@ -1,4 +1,4 @@
-### Total time spent on project: 72h
+### Total time spent on project: 74h
 ### 9.3.2017 (3h)
 - Project started
 - Landing page configured
@@ -37,7 +37,7 @@
 - Bundle updated
 - Fix and add tests and database config updated
 - Map Yahoo scraper results to finance object
-### 25.12 (2h)
+### 25.12 (6h)
 - Some more Yahoo to object mapping and tests
 - Added delayed_job gem for background jobs
 - Csv read is now ran on background
